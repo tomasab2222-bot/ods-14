@@ -1,0 +1,528 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Zalando+Sans+Expanded:ital,wght@0,200..900;1,200..900&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    font-family: "DM Sans";
+}
+
+html, body{
+    overflow-x: hidden;
+}
+
+body{
+    background-color: #eafdff;
+}
+:root{
+    --azul1:#12313D;
+    --azul2:#004346;
+    --azul3:#177788;
+    --cards: #b3d8df;
+}
+
+
+form{
+    display: none;
+}
+nav{
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+    padding: 1em;
+    background-color: var(--azul2);
+    padding: 1.5em;
+    border-radius: 15px 0 0 15px;
+    right: 0;
+    transform: translateX(100%);
+    top: 10vh;
+    transition: 0.4s;
+}
+
+#burga:hover + nav{
+   transform: translateX(0);
+}
+
+nav a{
+    color: white;
+    font-weight: 500;
+}
+
+header{
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1em;
+    height: 15vh;
+    background-color: var(--azul1);
+}
+
+#logo{
+    width: 60px;
+}
+
+#hero{
+    background-image: url(img/ballena.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    height: 50vh;
+    padding: 2em;
+    align-content: end;
+    align-items: center;
+}
+
+h1{
+    font-family: "Zalando Sans Expanded";
+    font-weight: 600;
+    color: white;
+    font-size: 2.5em;
+    margin-bottom: 0.5em;
+    text-align: center;
+}
+
+#hero p{
+    color: white;
+    display: none;
+    text-align: center;
+}
+
+#mail{
+    padding: 2em;
+    text-align: center;
+    background-color: var(--azul3);
+    margin: 2em;
+    border-radius: 2em;
+}
+
+#mail h2{
+    margin-bottom: 0.5em;
+    color: white;
+    font-size: 2em;
+}
+
+#mail p{
+    margin-bottom: 1em;
+    color: white;
+}
+
+input, select{
+    width: 100%;
+
+    padding: 1em;
+
+    margin-bottom: 1em;
+
+    border: 2px solid var(--azul2);
+
+    border-radius: 10px;
+}
+
+
+#mail a{
+    display: inline-block;
+    color: white;
+    background-color: var(--azul2);
+    padding: 0.6em 2em;
+    border-radius: 20px;
+    transition: 0.3s;
+}
+
+#mail a:hover{
+    color: var(--azul2);
+    background-color: white;
+}
+
+#galeria {
+    display: flex;
+    flex-direction: column;
+}
+
+.info, .link, .imagen, .infolarga {
+    aspect-ratio: 1;
+}
+
+.infolarga {
+    background-color: var(--azul3);
+    padding: 2em;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 1em;
+}
+.infolarga h2 { color: white; }
+.infolarga p  { color: white; line-height: 1.5em; }
+
+.infolarga {
+    display: none;
+}
+
+.imagen img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.info {
+    background-color: var(--azul1);
+    padding: 2em;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 1em;
+}
+.info h2 { color: white; }
+.info p  { color: white; line-height: 1.5em; }
+
+.link {
+    background-color: var(--azul2);
+    padding: 2em;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 1em;
+}
+.link h2 { color: white; }
+
+.link a {
+    display: inline-block;
+    background-color: white;
+    color: var(--azul2);
+    padding: 10px 30px;
+    border-radius: 25px;
+    align-self: flex-start;
+    transition: 0.2s;
+}
+
+.link a:hover{
+    background-color: var(--azul2);
+    border: white solid 2px;
+        padding: 8px 28px;
+    color: white;
+}
+
+#cards h3{
+color: var(--azul2);
+font-family: "Zalando Sans Expanded";
+margin: 1.5em 0 ;
+font-size: 1.3em;
+text-align: center;
+}
+
+#cards h2{
+    color: var(--azul2);
+    margin-bottom: 0.5em;
+}
+
+#cards{
+    width: 90%;
+    margin: auto;
+    max-width: 1200px;
+}
+
+#cards a{
+    display: inline-block;
+    padding: 0.5em 1em;
+    border-radius: 20px;
+    color:var(--azul2);
+    background-color: white;
+    font-weight: 600;
+    margin-top: 1em;
+    transition: 0.3s;
+}
+
+#cards a:hover{
+    color: white;
+    background-color: var(--azul2);
+}
+
+
+#cards p{
+    color: var(--azul1);
+}
+
+#cards article{
+    background-color: var(--cards) ;
+    padding: 1em;
+    border-radius: 7px;
+    margin-bottom: 1em;
+    position: relative;
+}
+
+#cards-abajo img {
+    display: none;
+}
+
+#cards-abajo {
+    display: contents;
+}
+
+#cards img{
+    width: 100%;
+    border-radius: 6px;
+    margin-bottom: 0.7em;
+    height: 200px;
+    object-fit: cover;
+}
+
+.nuevo{
+    background-color: var(--azul2);
+    color: white;
+    font-weight: 600;
+    padding: 0.5em;
+    letter-spacing: 0.1em;
+    border-radius: 20px 0px 0px 20px;
+    position: absolute;
+    right: 0;
+    top: 1.5em;
+    padding-left: 1em;
+}
+
+footer {
+    background-color: var(--azul1);
+    padding: 1.3em 2em;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#logo-footer {
+    width: 60px;
+}
+
+#redes {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.5em;
+}
+
+#redes p {
+    color: white;
+    font-weight: 600;
+    text-align: center;
+    font-size: 0.9em;
+}
+
+#iconos {
+    display: flex;
+    gap: 0.6em;
+}
+
+#redes img {
+    width: 19px;
+}
+
+
+@media all and (min-width:768px){
+    #burga{
+        display: none;
+    }
+        
+    nav{
+        display: block;
+        background-color: transparent;
+        position: static;
+        transform: translateX(0);
+    }
+
+    nav a{
+        padding: 10px 16px;
+        transition: 0.2s;
+        border-radius: 20px;
+    }
+
+    nav a:hover{
+        padding: 6px 12px;
+        border: 2px white solid;
+        background-color: rgba(255, 255, 255, 0.185);
+
+    }
+
+
+    h1 {
+    text-align: left;
+    font-size: 3em;
+    margin-bottom: 0;
+}
+
+#mail{
+    width: 85%;
+    margin: 3em auto ;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    
+#mail h2{ 
+    margin-bottom: 0;
+
+}
+    #mail-row{
+        display: flex;
+        gap: 1em;
+        align-items: center;
+        width: 100%;
+        justify-content: center;
+    }
+
+    #mail-row input, #mail-row select{
+        flex: 1;
+        margin-bottom: 0;
+        width: auto;
+    }
+
+    .infolarga {
+    display: flex;
+}
+
+#galeria {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-areas:
+        "info1 link"
+        "imagen1 link"
+        "infolarga infolarga"
+        "info2 imagen2";
+}
+
+
+
+#galeria .info:nth-child(1){
+     grid-area: info1; 
+    }
+#galeria .imagen:nth-child(2){
+     grid-area: imagen1; 
+    }
+#galeria .link{
+     grid-area: link; aspect-ratio: auto; 
+    }
+#galeria .infolarga{
+     grid-area: infolarga; aspect-ratio: auto; 
+    }
+#galeria .info:nth-child(4){
+     grid-area: info2; 
+    }
+#galeria .imagen:nth-child(5){
+     grid-area: imagen2; 
+    }
+
+#cards {
+    width: 85%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1em;
+}
+
+#cards h3 {
+    grid-column: 1 / -1;
+    font-size: 2em;
+}
+
+#cards-abajo {
+
+    display: grid;
+    grid-template-rows: 1fr 1fr;
+    gap: 1em;
+}
+
+
+
+}
+
+@media all and (min-width:1024px){
+    #galeria {
+        margin-top: 10em;
+        grid-template-columns: 1fr 1fr 1fr 1fr;
+        grid-template-areas:
+            "info1   link  infolarga infolarga"
+            "imagen1 link  info2     imagen2";
+    }
+
+    #galeria .info:nth-child(1)  {
+         grid-area: info1; aspect-ratio: auto;
+         }
+    #galeria .imagen:nth-child(2){
+         grid-area: imagen1; aspect-ratio: auto; 
+        }
+    #galeria .link               {
+         grid-area: link; aspect-ratio: auto; 
+        }
+    #galeria .infolarga          {
+         grid-area: infolarga; aspect-ratio: auto; 
+        }
+    #galeria .info:nth-child(4)  {
+         grid-area: info2; aspect-ratio: auto; 
+        }
+    #galeria .imagen:nth-child(5){
+         grid-area: imagen2; aspect-ratio: auto; 
+        }
+
+#cards {
+    grid-template-columns: 1fr 1fr 1fr;
+}
+
+#cards h3 {
+    font-size: 2.5em;
+}
+
+#cards-abajo {
+    grid-column: 1 / -1;
+    display: flex;
+    justify-content: center;
+    gap: 1em;
+}
+
+#cards-abajo article {
+    width: calc(33% - 0.5em);
+}
+
+#cards-abajo img {
+    display: block;
+}
+
+#hero{
+    height: 60vh;
+    padding-bottom: 0;
+}
+ #hero p{
+    margin-bottom: 1.5em;
+    font-size: 1.4em;
+    display: block;
+    text-align: left;
+    width: 60%;
+ }
+ #hero h1{
+    font-size: 3em;
+    width: 60%;
+ }
+
+ nav a{ 
+    font-size: 1em;
+ }
+
+ #inicio{
+    position: relative;
+ }
+#mail{
+    position: absolute;
+    width: 35%;
+    right: 3%;
+    bottom: -10em;
+
+}
+#mail-row {
+    flex-direction: column;
+    width: 100%;
+}
+
+#mail-row input, #mail-row select {
+    width: 100%;
+}
+
+}
